@@ -29,5 +29,12 @@ Classes:
 
 Training curve for the best model:
 
+![deepglobe_naipRGB_512_v6_trainhist_24](https://user-images.githubusercontent.com/3596509/217090327-a1ccb56f-b61b-4896-b496-f6d2f02aa2aa.png)
+
 Some example validation outputs:
 
+![deepglobe_naipRGB_512_v6_val_324](https://user-images.githubusercontent.com/3596509/217090454-a88524fc-80ad-4a8b-ab2d-f4d5a5eef07a.png)
+![deepglobe_naipRGB_512_v6_val_288](https://user-images.githubusercontent.com/3596509/217090456-d51c3bed-dc63-4b6f-854b-237214e14dfb.png)
+![deepglobe_naipRGB_512_v6_val_294](https://user-images.githubusercontent.com/3596509/217090457-44356043-6458-4fe6-9712-47e44df65a99.png)
+![deepglobe_naipRGB_512_v6_val_306](https://user-images.githubusercontent.com/3596509/217090459-e5336fc3-3751-4632-988f-7d0485b038cf.png)
+![deepglobe_naipRGB_512_v6_val_309](https://user-images.githubusercontent.com/3596509/217090461-232692ca-6c58-4dcc-9a30-9089fd713962.png)
