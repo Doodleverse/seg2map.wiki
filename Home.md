@@ -1,1 +1,1 @@
-Welcome to the seg2map wiki!
+Seg2Map is an interactive web map app for applying Doodleverse/Zoo models to geospatial imagery
