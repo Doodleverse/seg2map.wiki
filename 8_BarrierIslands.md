@@ -3,7 +3,9 @@
 
 # :floppy_disk: Menu
 
-BarrierIslands is a dataset for ......
+* BarrierIslands is a dataset for segmentation of images of coastal barrier island environments
+* [dataset](https://www.sciencebase.gov/catalog/item/5d5ece47e4b01d82ce961e36)
+* [paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0209986)
 
 Classes:
 0. xx
