@@ -31,6 +31,12 @@ Training curve for the best model:
 
 Some example validation outputs:
 
+![xbd_building_RGB_768_v4_val_93](https://user-images.githubusercontent.com/3596509/221050056-9053fe54-a49c-40f5-8207-5ae5bd5f6a91.png)
+![xbd_building_RGB_768_v4_val_97](https://user-images.githubusercontent.com/3596509/221050059-eda3f4c1-0210-4576-a812-dd57e27882d9.png)
+![xbd_building_RGB_768_v4_val_104](https://user-images.githubusercontent.com/3596509/221050062-77ec821f-47d4-4097-9fa9-591da88d8c5f.png)
+![xbd_building_RGB_768_v4_val_132](https://user-images.githubusercontent.com/3596509/221050063-7536f401-8356-4660-a170-2b510eeeffec.png)
+![xbd_building_RGB_768_v4_val_137](https://user-images.githubusercontent.com/3596509/221050064-008c5a9c-e8f7-43a0-a6a5-2cb4f0139b42.png)
+
 
 ## Model for 768x768 imagery, building damage
 * Zenodo release: https://doi.org/10.5281/zenodo.7613175
@@ -43,3 +49,11 @@ Training curve for the best model:
 ![](https://zenodo.org/record/7613175/files/xbd_RGB_768_v3_trainhist_7.png)
 
 Some example validation outputs:
+
+![xbd_RGB_768_v3_val_73](https://user-images.githubusercontent.com/3596509/221049903-a967131a-347b-4921-9cf2-6855eaf59d79.png)
+![xbd_RGB_768_v3_val_84](https://user-images.githubusercontent.com/3596509/221049906-73fab961-2842-441b-934c-ee90b06d0086.png)
+![xbd_RGB_768_v3_val_112](https://user-images.githubusercontent.com/3596509/221049914-c5d53b26-0561-441d-8d99-8d87844c2b11.png)
+![xbd_RGB_768_v3_val_113](https://user-images.githubusercontent.com/3596509/221049918-52597fac-09ab-4e57-9276-bf2350c7ac98.png)
+![xbd_RGB_768_v3_val_127](https://user-images.githubusercontent.com/3596509/221049921-559066bc-7f57-4ee0-a6d4-814070111e47.png)
+
+
