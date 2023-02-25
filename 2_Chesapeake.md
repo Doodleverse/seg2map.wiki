@@ -38,3 +38,20 @@ Some example validation outputs:
 
 
 
+### Segformer model for 7 classes, 512x512 imagery
+* Zenodo release: https://zenodo.org/record/7677506#.Y_pdBIDMJkg
+* segmentation zoo model name: `chesapeake_7class_segformer_7677506`
+* Buscombe, Daniel. (2023). Doodleverse/Segmentation Zoo/Seg2Map Segformer models for Chesapeake/7-class segmentation of RGB 512x512 high-res. images (v1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.7677506
+
+Training curve for the best model:
+
+![](https://zenodo.org/record/7677506/files/ches_7class_naipRGB_512_segformer_v3_trainhist_16.png?download=1)
+
+Some example validation outputs: 
+
+![ches_7class_naipRGB_512_segformer_v3_val_245](https://user-images.githubusercontent.com/3596509/221378988-8530f5ff-ef52-46b3-82d3-e29f40c2c538.png)
+![ches_7class_naipRGB_512_segformer_v3_val_260](https://user-images.githubusercontent.com/3596509/221378989-6ce2daee-43e6-4476-bee6-d50542081ad9.png)
+![ches_7class_naipRGB_512_segformer_v3_val_280](https://user-images.githubusercontent.com/3596509/221378990-fd2a3821-ddd0-4f7d-89d6-7e0f638e0bd9.png)
+![ches_7class_naipRGB_512_segformer_v3_val_286](https://user-images.githubusercontent.com/3596509/221378993-95d4660b-6c01-47fe-9081-a2b93cd8d5b5.png)
+![ches_7class_naipRGB_512_segformer_v3_val_319](https://user-images.githubusercontent.com/3596509/221378994-4d443617-5300-4be9-ba97-19754c67a5dd.png)
+
